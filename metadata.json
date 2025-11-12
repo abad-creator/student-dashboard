@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Student Attendance & Payment Manager",
+  "description": "A clean and modern dashboard to track student attendance, set pricing, and calculate payments. Easily manage student lists, input attendance hours, and generate total amounts due for individuals and the entire group.",
+  "requestFramePermissions": []
+}
